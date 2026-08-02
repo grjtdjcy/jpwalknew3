@@ -1,0 +1,17 @@
+{
+  "name": "日语随身听",
+  "short_name": "日语随身听",
+  "description": "日语单词听力练习应用",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1A1A2E",
+  "theme_color": "#1A1A2E",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

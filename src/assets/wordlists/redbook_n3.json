@@ -1,0 +1,43 @@
+{
+  "book": {
+    "id": "hongbaoshu",
+    "name": "日语红宝书",
+    "level": "N3",
+    "levelName": "N3 级别",
+    "description": "红宝书 N3 级词汇示例（按官方单元结构整理）",
+    "units": [
+      {
+        "id": "n3u1",
+        "name": "第1单元 · 动词（抽象行为）",
+        "words": [
+          { "word": "あきらめる", "kana": "あきらめる", "meaning": "放弃，死心", "pos": "动词" },
+          { "word": "あつかう", "kana": "あつかう", "meaning": "处理；对待", "pos": "动词" },
+          { "word": "いわう", "kana": "いわう", "meaning": "祝贺，庆贺", "pos": "动词" },
+          { "word": "うたがう", "kana": "うたがう", "meaning": "怀疑，疑惑", "pos": "动词" },
+          { "word": "うつ", "kana": "うつ", "meaning": "打，敲；拍（照）", "pos": "动词" },
+          { "word": "うやまう", "kana": "うやまう", "meaning": "尊敬，敬重", "pos": "动词" },
+          { "word": "えらぶ", "kana": "えらぶ", "meaning": "选择，挑选", "pos": "动词" },
+          { "word": "かさねる", "kana": "かさねる", "meaning": "重叠；积累", "pos": "动词" },
+          { "word": "かたづける", "kana": "かたづける", "meaning": "整理，收拾", "pos": "动词" },
+          { "word": "くらべる", "kana": "くらべる", "meaning": "比较，对照", "pos": "动词" }
+        ]
+      },
+      {
+        "id": "n3u2",
+        "name": "第2单元 · 名词（社会·生活）",
+        "words": [
+          { "word": "きかい", "kana": "きかい", "meaning": "机会；机器", "pos": "名词" },
+          { "word": "きそく", "kana": "きそく", "meaning": "规则，规章", "pos": "名词" },
+          { "word": "くうき", "kana": "くうき", "meaning": "空气；气氛", "pos": "名词" },
+          { "word": "げんいん", "kana": "げんいん", "meaning": "原因", "pos": "名词" },
+          { "word": "こうどう", "kana": "こうどう", "meaning": "行动，行为", "pos": "名词" },
+          { "word": "じゅんび", "kana": "じゅんび", "meaning": "准备", "pos": "名词" },
+          { "word": "せいかく", "kana": "せいかく", "meaning": "性格；正确", "pos": "名词" },
+          { "word": "たいど", "kana": "たいど", "meaning": "态度", "pos": "名词" },
+          { "word": "つごう", "kana": "つごう", "meaning": "方便；情况", "pos": "名词" },
+          { "word": "ひつよう", "kana": "ひつよう", "meaning": "必要", "pos": "名词" }
+        ]
+      }
+    ]
+  }
+}

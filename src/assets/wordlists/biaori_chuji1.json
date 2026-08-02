@@ -1,0 +1,83 @@
+{
+  "book": {
+    "id": "biaori",
+    "name": "标准日本语",
+    "level": "chuji1",
+    "levelName": "初级 上",
+    "description": "新版中日交流标准日本语 初级上 单词表示例（按原书课次整理）",
+    "units": [
+      {
+        "id": "lesson1",
+        "name": "第1课 李さんは 中国人です",
+        "words": [
+          { "word": "ちゅうごくじん", "kana": "ちゅうごくじん", "meaning": "中国人", "pos": "名词" },
+          { "word": "にほんじん", "kana": "にほんじん", "meaning": "日本人", "pos": "名词" },
+          { "word": "かんこくじん", "kana": "かんこくじん", "meaning": "韩国人", "pos": "名词" },
+          { "word": "がくせい", "kana": "がくせい", "meaning": "学生", "pos": "名词" },
+          { "word": "せんせい", "kana": "せんせい", "meaning": "老师；医生", "pos": "名词" },
+          { "word": "りゅうがくせい", "kana": "りゅうがくせい", "meaning": "留学生", "pos": "名词" },
+          { "word": "かいしゃいん", "kana": "かいしゃいん", "meaning": "公司职员", "pos": "名词" },
+          { "word": "きょうじゅ", "kana": "きょうじゅ", "meaning": "教授", "pos": "名词" },
+          { "word": "しゃいん", "kana": "しゃいん", "meaning": "职员", "pos": "名词" },
+          { "word": "きぎょう", "kana": "きぎょう", "meaning": "企业", "pos": "名词" },
+          { "word": "だいがく", "kana": "だいがく", "meaning": "大学", "pos": "名词" },
+          { "word": "ちち", "kana": "ちち", "meaning": "（我）父亲", "pos": "名词" }
+        ]
+      },
+      {
+        "id": "lesson2",
+        "name": "第2课 これは 本です",
+        "words": [
+          { "word": "ほん", "kana": "ほん", "meaning": "书", "pos": "名词" },
+          { "word": "かばん", "kana": "かばん", "meaning": "包，公文包", "pos": "名词" },
+          { "word": "えんぴつ", "kana": "えんぴつ", "meaning": "铅笔", "pos": "名词" },
+          { "word": "かさ", "kana": "かさ", "meaning": "伞", "pos": "名词" },
+          { "word": "くつ", "kana": "くつ", "meaning": "鞋", "pos": "名词" },
+          { "word": "しんぶん", "kana": "しんぶん", "meaning": "报纸", "pos": "名词" },
+          { "word": "ざっし", "kana": "ざっし", "meaning": "杂志", "pos": "名词" },
+          { "word": "じしょ", "kana": "じしょ", "meaning": "词典", "pos": "名词" },
+          { "word": "てがみ", "kana": "てがみ", "meaning": "信", "pos": "名词" },
+          { "word": "くるま", "kana": "くるま", "meaning": "车；汽车", "pos": "名词" },
+          { "word": "つくえ", "kana": "つくえ", "meaning": "桌子", "pos": "名词" },
+          { "word": "でんわ", "kana": "でんわ", "meaning": "电话", "pos": "名词" }
+        ]
+      },
+      {
+        "id": "lesson3",
+        "name": "第3课 ここは デパートです",
+        "words": [
+          { "word": "デパート", "kana": "デパート", "meaning": "百货商店", "pos": "名词" },
+          { "word": "しょくどう", "kana": "しょくどう", "meaning": "食堂；餐厅", "pos": "名词" },
+          { "word": "ゆうびんきょく", "kana": "ゆうびんきょく", "meaning": "邮局", "pos": "名词" },
+          { "word": "ぎんこう", "kana": "ぎんこう", "meaning": "银行", "pos": "名词" },
+          { "word": "としょかん", "kana": "としょかん", "meaning": "图书馆", "pos": "名词" },
+          { "word": "びょういん", "kana": "びょういん", "meaning": "医院", "pos": "名词" },
+          { "word": "ほんや", "kana": "ほんや", "meaning": "书店", "pos": "名词" },
+          { "word": "えき", "kana": "えき", "meaning": "车站", "pos": "名词" },
+          { "word": "でんしゃ", "kana": "でんしゃ", "meaning": "电车", "pos": "名词" },
+          { "word": "ひこうき", "kana": "ひこうき", "meaning": "飞机", "pos": "名词" },
+          { "word": "バス", "kana": "バス", "meaning": "公共汽车", "pos": "名词" },
+          { "word": "タクシー", "kana": "タクシー", "meaning": "出租车", "pos": "名词" }
+        ]
+      },
+      {
+        "id": "lesson4",
+        "name": "第4课 部屋に 机と いすが あります",
+        "words": [
+          { "word": "へや", "kana": "へや", "meaning": "房间，屋子", "pos": "名词" },
+          { "word": "にわ", "kana": "にわ", "meaning": "院子", "pos": "名词" },
+          { "word": "いす", "kana": "いす", "meaning": "椅子", "pos": "名词" },
+          { "word": "まど", "kana": "まど", "meaning": "窗户", "pos": "名词" },
+          { "word": "うえ", "kana": "うえ", "meaning": "上面", "pos": "名词" },
+          { "word": "した", "kana": "した", "meaning": "下面", "pos": "名词" },
+          { "word": "まえ", "kana": "まえ", "meaning": "前面", "pos": "名词" },
+          { "word": "うしろ", "kana": "うしろ", "meaning": "后面", "pos": "名词" },
+          { "word": "みぎ", "kana": "みぎ", "meaning": "右边", "pos": "名词" },
+          { "word": "ひだり", "kana": "ひだり", "meaning": "左边", "pos": "名词" },
+          { "word": "なか", "kana": "なか", "meaning": "里面；中间", "pos": "名词" },
+          { "word": "ちかく", "kana": "ちかく", "meaning": "附近", "pos": "名词" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "book": {
+    "id": "hongbaoshu",
+    "name": "日语红宝书",
+    "level": "N5",
+    "levelName": "N5 级别",
+    "description": "红宝书 N5 级词汇示例（按官方单元结构整理）",
+    "units": [
+      {
+        "id": "n5u1",
+        "name": "第1单元 · 基础名词（人·时间·场所）",
+        "words": [
+          { "word": "わたし", "kana": "わたし", "meaning": "我", "pos": "代词" },
+          { "word": "あなた", "kana": "あなた", "meaning": "你", "pos": "代词" },
+          { "word": "がくせい", "kana": "がくせい", "meaning": "学生", "pos": "名词" },
+          { "word": "せんせい", "kana": "せんせい", "meaning": "老师；先生", "pos": "名词" },
+          { "word": "かいしゃいん", "kana": "かいしゃいん", "meaning": "公司职员", "pos": "名词" },
+          { "word": "いま", "kana": "いま", "meaning": "现在", "pos": "名词" },
+          { "word": "あさ", "kana": "あさ", "meaning": "早晨", "pos": "名词" },
+          { "word": "ばん", "kana": "ばん", "meaning": "晚上", "pos": "名词" },
+          { "word": "きょう", "kana": "きょう", "meaning": "今天", "pos": "名词" },
+          { "word": "あした", "kana": "あした", "meaning": "明天", "pos": "名词" },
+          { "word": "きのう", "kana": "きのう", "meaning": "昨天", "pos": "名词" },
+          { "word": "えき", "kana": "えき", "meaning": "车站", "pos": "名词" }
+        ]
+      },
+      {
+        "id": "n5u2",
+        "name": "第2单元 · 基础动词（日常动作）",
+        "words": [
+          { "word": "いく", "kana": "いく", "meaning": "去", "pos": "动词" },
+          { "word": "くる", "kana": "くる", "meaning": "来", "pos": "动词" },
+          { "word": "かえる", "kana": "かえる", "meaning": "回家；回去", "pos": "动词" },
+          { "word": "たべる", "kana": "たべる", "meaning": "吃", "pos": "动词" },
+          { "word": "のむ", "kana": "のむ", "meaning": "喝", "pos": "动词" },
+          { "word": "みる", "kana": "みる", "meaning": "看", "pos": "动词" },
+          { "word": "きく", "kana": "きく", "meaning": "听；问", "pos": "动词" },
+          { "word": "よむ", "kana": "よむ", "meaning": "读", "pos": "动词" },
+          { "word": "かく", "kana": "かく", "meaning": "写", "pos": "动词" },
+          { "word": "はなす", "kana": "はなす", "meaning": "说；说话", "pos": "动词" },
+          { "word": "はたらく", "kana": "はたらく", "meaning": "工作；劳动", "pos": "动词" },
+          { "word": "やすむ", "kana": "やすむ", "meaning": "休息；请假", "pos": "动词" }
+        ]
+      },
+      {
+        "id": "n5u3",
+        "name": "第3单元 · 常用形容词",
+        "words": [
+          { "word": "おおきい", "kana": "おおきい", "meaning": "大的", "pos": "形容词" },
+          { "word": "ちいさい", "kana": "ちいさい", "meaning": "小的", "pos": "形容词" },
+          { "word": "あたらしい", "kana": "あたらしい", "meaning": "新的", "pos": "形容词" },
+          { "word": "ふるい", "kana": "ふるい", "meaning": "旧的；古老的", "pos": "形容词" },
+          { "word": "たかい", "kana": "たかい", "meaning": "高的；贵的", "pos": "形容词" },
+          { "word": "やすい", "kana": "やすい", "meaning": "便宜的", "pos": "形容词" },
+          { "word": "あつい", "kana": "あつい", "meaning": "热的", "pos": "形容词" },
+          { "word": "さむい", "kana": "さむい", "meaning": "冷的", "pos": "形容词" },
+          { "word": "おもしろい", "kana": "おもしろい", "meaning": "有趣的", "pos": "形容词" },
+          { "word": "たのしい", "kana": "たのしい", "meaning": "快乐的", "pos": "形容词" },
+          { "word": "すき", "kana": "すき", "meaning": "喜欢", "pos": "形容动词" },
+          { "word": "きらい", "kana": "きらい", "meaning": "讨厌", "pos": "形容动词" }
+        ]
+      }
+    ]
+  }
+}

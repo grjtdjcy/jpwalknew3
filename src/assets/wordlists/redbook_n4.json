@@ -1,0 +1,43 @@
+{
+  "book": {
+    "id": "hongbaoshu",
+    "name": "日语红宝书",
+    "level": "N4",
+    "levelName": "N4 级别",
+    "description": "红宝书 N4 级词汇示例（按官方单元结构整理）",
+    "units": [
+      {
+        "id": "n4u1",
+        "name": "第1单元 · 动词（动作·变化）",
+        "words": [
+          { "word": "あびる", "kana": "あびる", "meaning": "淋，浇；洗（澡）", "pos": "动词" },
+          { "word": "あらう", "kana": "あらう", "meaning": "洗", "pos": "动词" },
+          { "word": "おきる", "kana": "おきる", "meaning": "起床；发生", "pos": "动词" },
+          { "word": "おしえる", "kana": "おしえる", "meaning": "教；告诉", "pos": "动词" },
+          { "word": "おぼえる", "kana": "おぼえる", "meaning": "记住；学会", "pos": "动词" },
+          { "word": "おもいだす", "kana": "おもいだす", "meaning": "想起，回忆起", "pos": "动词" },
+          { "word": "かわく", "kana": "かわく", "meaning": "干，渴", "pos": "动词" },
+          { "word": "きえる", "kana": "きえる", "meaning": "消失；熄灭", "pos": "动词" },
+          { "word": "きこえる", "kana": "きこえる", "meaning": "听得见", "pos": "动词" },
+          { "word": "くもる", "kana": "くもる", "meaning": "天阴", "pos": "动词" }
+        ]
+      },
+      {
+        "id": "n4u2",
+        "name": "第2单元 · 动词（状态·他动）",
+        "words": [
+          { "word": "こたえる", "kana": "こたえる", "meaning": "回答，答复", "pos": "动词" },
+          { "word": "こまる", "kana": "こまる", "meaning": "为难，难办", "pos": "动词" },
+          { "word": "さがす", "kana": "さがす", "meaning": "寻找，搜查", "pos": "动词" },
+          { "word": "しめる", "kana": "しめる", "meaning": "关，闭", "pos": "动词" },
+          { "word": "しらせる", "kana": "しらせる", "meaning": "通知，告知", "pos": "动词" },
+          { "word": "そだてる", "kana": "そだてる", "meaning": "养育，培养", "pos": "动词" },
+          { "word": "たつ", "kana": "たつ", "meaning": "站，立", "pos": "动词" },
+          { "word": "つたえる", "kana": "つたえる", "meaning": "传达，转告", "pos": "动词" },
+          { "word": "なおす", "kana": "なおす", "meaning": "修理；改正；治愈", "pos": "动词" },
+          { "word": "のこる", "kana": "のこる", "meaning": "留下，剩下", "pos": "动词" }
+        ]
+      }
+    ]
+  }
+}
